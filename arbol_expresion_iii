@@ -1,0 +1,22 @@
+// Expresion iii
+digraph {
+	ROOT [label=or]
+	LEFT [label=and]
+	RIGHT [label=not]
+	ROOT -> LEFT
+	ROOT -> RIGHT
+	A [label=A]
+	OR [label=or]
+	LEFT -> A
+	LEFT -> OR
+	C [label=C]
+	B [label=B]
+	OR -> C
+	OR -> B
+	ANDF [label=and]
+	RIGHT -> ANDF
+	TRUE [label=true]
+	FALSE [label=false]
+	ANDF -> TRUE
+	ANDF -> FALSE
+}

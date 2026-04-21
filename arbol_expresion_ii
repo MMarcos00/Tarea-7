@@ -1,0 +1,20 @@
+// Expresion ii
+digraph {
+	ROOT [label=or]
+	LEFT [label=and]
+	B [label=B]
+	ROOT -> LEFT
+	ROOT -> B
+	OR [label=or]
+	NOTA [label=not]
+	LEFT -> OR
+	LEFT -> NOTA
+	A [label=A]
+	B2 [label=B]
+	OR -> A
+	OR -> B2
+	C [label=C]
+	OR -> C
+	A3 [label=A]
+	NOTA -> A3
+}

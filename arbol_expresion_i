@@ -1,0 +1,20 @@
+// Expresion i
+digraph {
+	E [label=or]
+	A [label=A]
+	AND [label=and]
+	E -> A
+	E -> AND
+	B [label=B]
+	NOT [label=not]
+	AND -> B
+	AND -> NOT
+	OR [label=or]
+	NOT -> OR
+	B2 [label=B]
+	A2 [label=A]
+	OR -> B2
+	OR -> A2
+	TRUE [label=true]
+	AND -> TRUE
+}
